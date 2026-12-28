@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RanobeControl</title>
+<style>body{font-family:system-ui;max-width:640px;margin:24px auto;padding:0 16px;line-height:1.5}a{font-size:20px}code{background:#eee;padding:2px 6px;border-radius:6px}</style>
+</head><body>
+<h1>RanobeControl</h1>
+<p>Remote-control <a href="https://ranobes.top">ranobes.top</a> in Firefox Android from any browser tab.
+The Android app hosts a small web server on the phone; this userscript (in Tampermonkey / Violentmonkey)
+polls it at <code>127.0.0.1:8765</code> and scrolls / turns chapters in the page.</p>
+<p><a href="ranobe-control.user.js">Install the userscript</a> (open in Firefox with Tampermonkey/Violentmonkey installed, confirm Install).</p>
+<ol>
+<li>Install the RanobeControl APK and tap “Start web control”.</li>
+<li>Install this userscript in Firefox (Tampermonkey or Violentmonkey).</li>
+<li>Open a chapter on ranobes.top — the app panel should show “Firefox userscript: ON”.</li>
+<li>Open the control URL shown in the app in any browser tab (same Wi-Fi, or via Tailscale/port-forward over the internet) and use its buttons.</li>
+</ol>
+<p>Source: <a href="https://github.com/atharvashelkeatwork/muskan">github.com/atharvashelkeatwork/muskan</a></p>
+</body></html>
